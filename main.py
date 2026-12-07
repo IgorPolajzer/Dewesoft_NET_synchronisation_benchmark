@@ -1,7 +1,10 @@
-import json
 from pathlib import Path
 
+from file_util import crop_to_shortest, extract_channel, load_benchmarks
+from plot_util import plot_delta_t
+
 EXPORTS_DIR = Path(r"C:\Users\Public\Documents\Dewesoft\Exports")
+OUTPUT_FILE = Path(__file__).parent / "benchmarks" / "delta_t_comparison.png"
 
 BENCHMARK_FILES = (
     "Standalone_synchronisation",
@@ -9,23 +12,18 @@ BENCHMARK_FILES = (
     "IRIG-B_DC_synchronisation",
 )
 
-
-def load_json(file_path: Path) -> dict:
-    with file_path.open(encoding="utf-8") as file:
-        return json.load(file)
-
-
-def load_benchmarks(directory: Path, file_names: tuple[str, ...]) -> dict[str, dict]:
-    return {name: load_json(directory / f"{name}.json") for name in file_names}
+DELTA_T_CHANNEL = (
+    "Channel :A diagnostic measurment,169.254.8.120:B diagnostic measurement/Delta T[ms]"
+)
 
 
 def main() -> None:
     benchmarks = load_benchmarks(EXPORTS_DIR, BENCHMARK_FILES)
 
-    standalone_sync = benchmarks["Standalone_synchronisation"]
-    clock_trigger_sync = benchmarks["Clock_trigger_synchronisation"]
-    irig_b_dc_sync = benchmarks["IRIG-B_DC_synchronisation"]
-    print("")
+    delta_t_channels = { name: extract_channel(benchmark, DELTA_T_CHANNEL) for name, benchmark in benchmarks.items() }
+    delta_t_channels = crop_to_shortest(delta_t_channels)
+
+    plot_delta_t(delta_t_channels, OUTPUT_FILE)
 
 
 if __name__ == "__main__":

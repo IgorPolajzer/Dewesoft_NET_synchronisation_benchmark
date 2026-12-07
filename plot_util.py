@@ -99,10 +99,7 @@ def plot_delta_t(
     overview_axes = figure.add_subplot(grid[0, :])
     plot_overview(overview_axes, channels, colors, zoomed)
 
-    deviation_axes = [
-        figure.add_subplot(grid[1, column], sharex=overview_axes)
-        for column in range(len(channels))
-    ]
+    deviation_axes = [figure.add_subplot(grid[1, column]) for column in range(len(channels))]
 
     for axes, (name, samples) in zip(deviation_axes, channels.items()):
         plot_deviation(axes, name, samples, colors[name])

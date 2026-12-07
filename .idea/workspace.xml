@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3ff44517-2a6c-48ff-be60-c017a99ce05d" name="Changes" comment="Finished benchmark util script">
+    <list default="true" id="3ff44517-2a6c-48ff-be60-c017a99ce05d" name="Changes" comment="Added IRIG-B_DC dissconection bench">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/file_util.py" beforeDir="false" afterPath="$PROJECT_DIR$/file_util.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
@@ -99,7 +99,7 @@
       <updated>1796028769876</updated>
       <workItem from="1796028770893" duration="6296000" />
       <workItem from="1796206088596" duration="2939000" />
-      <workItem from="1796635129063" duration="8563000" />
+      <workItem from="1796635129063" duration="9246000" />
     </task>
     <task id="LOCAL−00001" summary="Init commit">
       <option name="closed" value="true" />
@@ -129,7 +129,14 @@
       <option name="presentableId" value="LOCAL−00004" />
       <updated>1796639876618</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL−00005" summary="Added IRIG-B_DC dissconection bench">
+      <option name="closed" value="true" />
+      <created>1796648599163</created>
+      <option name="number" value="LOCAL−00005" />
+      <option name="presentableId" value="LOCAL−00005" />
+      <updated>1796648599163</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -139,9 +146,10 @@
     <MESSAGE value="Init commit" />
     <MESSAGE value="Read benchmarks into dicts" />
     <MESSAGE value="Finished benchmark util script" />
-    <option name="LAST_COMMIT_MESSAGE" value="Finished benchmark util script" />
+    <MESSAGE value="Added IRIG-B_DC dissconection bench" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added IRIG-B_DC dissconection bench" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/Dewesoft_NET_synchronisation_benchmark$main.coverage" NAME="main Coverage Results" MODIFIED="1796648217620" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Dewesoft_NET_synchronisation_benchmark$main.coverage" NAME="main Coverage Results" MODIFIED="1796648838035" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

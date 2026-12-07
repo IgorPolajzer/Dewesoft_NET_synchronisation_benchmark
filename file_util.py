@@ -26,8 +26,3 @@ def extract_channel(benchmark: dict, channel_name: str) -> Samples:
         if channel_name in trigger_block:
             return [(time, value) for time, value in trigger_block[channel_name]]
     raise KeyError(f"Channel '{channel_name}' not found in benchmark data")
-
-
-def crop_to_shortest(channels: dict[str, Samples]) -> dict[str, Samples]:
-    shortest_end = min(samples[-1][0] for samples in channels.values())
-    return { name: [(time, value) for time, value in samples if time <= shortest_end] for name, samples in channels.items() }

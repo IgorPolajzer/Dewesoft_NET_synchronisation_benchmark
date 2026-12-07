@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from file_util import crop_to_shortest, extract_channel, load_benchmarks
+from file_util import extract_channel, load_benchmarks
 from plot_util import plot_delta_t
 
 EXPORTS_DIR = Path(r"C:\Users\Public\Documents\Dewesoft\Exports")
@@ -28,7 +28,6 @@ def main() -> None:
     benchmarks = load_benchmarks(EXPORTS_DIR, BENCHMARK_FILES)
 
     delta_t_channels = { name: extract_channel(benchmark, DELTA_T_CHANNEL) for name, benchmark in benchmarks.items() }
-    delta_t_channels = crop_to_shortest(delta_t_channels)
 
     plot_delta_t(delta_t_channels, ZOOMED_BENCHMARKS, OUTPUT_FILE)
 

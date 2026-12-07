@@ -4,11 +4,11 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3ff44517-2a6c-48ff-be60-c017a99ce05d" name="Changes" comment="Read benchmarks into dicts">
-      <change afterPath="$PROJECT_DIR$/file_util.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/plot_util.py" afterDir="false" />
+    <list default="true" id="3ff44517-2a6c-48ff-be60-c017a99ce05d" name="Changes" comment="Finished benchmark util script">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/file_util.py" beforeDir="false" afterPath="$PROJECT_DIR$/file_util.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plot_util.py" beforeDir="false" afterPath="$PROJECT_DIR$/plot_util.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,7 +42,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.main.executor": "Debug",
+    "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
@@ -99,7 +99,7 @@
       <updated>1796028769876</updated>
       <workItem from="1796028770893" duration="6296000" />
       <workItem from="1796206088596" duration="2939000" />
-      <workItem from="1796635129063" duration="4298000" />
+      <workItem from="1796635129063" duration="8563000" />
     </task>
     <task id="LOCAL−00001" summary="Init commit">
       <option name="closed" value="true" />
@@ -122,7 +122,14 @@
       <option name="presentableId" value="LOCAL−00003" />
       <updated>1796636885542</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL−00004" summary="Finished benchmark util script">
+      <option name="closed" value="true" />
+      <created>1796639876618</created>
+      <option name="number" value="LOCAL−00004" />
+      <option name="presentableId" value="LOCAL−00004" />
+      <updated>1796639876618</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -131,9 +138,10 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Init commit" />
     <MESSAGE value="Read benchmarks into dicts" />
-    <option name="LAST_COMMIT_MESSAGE" value="Read benchmarks into dicts" />
+    <MESSAGE value="Finished benchmark util script" />
+    <option name="LAST_COMMIT_MESSAGE" value="Finished benchmark util script" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/Dewesoft_NET_synchronisation_benchmark$main.coverage" NAME="main Coverage Results" MODIFIED="1796637550749" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Dewesoft_NET_synchronisation_benchmark$main.coverage" NAME="main Coverage Results" MODIFIED="1796648217620" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

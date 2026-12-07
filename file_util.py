@@ -1,12 +1,20 @@
 import json
+import re
 from pathlib import Path
 
 Samples = list[tuple[float, float]]
 
+# Dewesoft exports array channel rows without separating commas ("]\n[").
+MISSING_ROW_COMMA = re.compile(r"\]\s*\n\[")
+
+
+def repair_dewesoft_json(text: str) -> str:
+    return MISSING_ROW_COMMA.sub("],\n[", text)
+
 
 def load_json(file_path: Path) -> dict:
-    with file_path.open(encoding="utf-8") as file:
-        return json.load(file)
+    text = file_path.read_text(encoding="utf-8")
+    return json.loads(repair_dewesoft_json(text))
 
 
 def load_benchmarks(directory: Path, file_names: tuple[str, ...]) -> dict[str, dict]:

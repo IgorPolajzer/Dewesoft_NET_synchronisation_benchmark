@@ -10,6 +10,13 @@ BENCHMARK_FILES = (
     "Standalone_synchronisation",
     "Clock_trigger_synchronisation",
     "IRIG-B_DC_synchronisation",
+    "IRIG-B_DC_disconnection_synchronisation",
+)
+
+ZOOMED_BENCHMARKS = (
+    "Clock_trigger_synchronisation",
+    "IRIG-B_DC_synchronisation",
+    "IRIG-B_DC_disconnection_synchronisation",
 )
 
 DELTA_T_CHANNEL = (
@@ -23,7 +30,7 @@ def main() -> None:
     delta_t_channels = { name: extract_channel(benchmark, DELTA_T_CHANNEL) for name, benchmark in benchmarks.items() }
     delta_t_channels = crop_to_shortest(delta_t_channels)
 
-    plot_delta_t(delta_t_channels, OUTPUT_FILE)
+    plot_delta_t(delta_t_channels, ZOOMED_BENCHMARKS, OUTPUT_FILE)
 
 
 if __name__ == "__main__":

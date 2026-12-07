@@ -4,7 +4,7 @@ from pathlib import Path
 EXPORTS_DIR = Path(r"C:\Users\Public\Documents\Dewesoft\Exports")
 
 BENCHMARK_FILES = (
-    "Standalone_sync_benchmark",
+    "Standalone_synchronisation",
     "Clock_trigger_synchronisation",
     "IRIG-B_DC_synchronisation",
 )
@@ -22,7 +22,7 @@ def load_benchmarks(directory: Path, file_names: tuple[str, ...]) -> dict[str, d
 def main() -> None:
     benchmarks = load_benchmarks(EXPORTS_DIR, BENCHMARK_FILES)
 
-    standalone_sync = benchmarks["Standalone_sync_benchmark"]
+    standalone_sync = benchmarks["Standalone_synchronisation"]
     clock_trigger_sync = benchmarks["Clock_trigger_synchronisation"]
     irig_b_dc_sync = benchmarks["IRIG-B_DC_synchronisation"]
     print("")

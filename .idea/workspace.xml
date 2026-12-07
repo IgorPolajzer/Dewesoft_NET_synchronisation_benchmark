@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3ff44517-2a6c-48ff-be60-c017a99ce05d" name="Changes" comment="Init commit">
+    <list default="true" id="3ff44517-2a6c-48ff-be60-c017a99ce05d" name="Changes" comment="Read benchmarks into dicts">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
@@ -97,6 +97,7 @@
       <updated>1796028769876</updated>
       <workItem from="1796028770893" duration="6296000" />
       <workItem from="1796206088596" duration="2939000" />
+      <workItem from="1796635129063" duration="1440000" />
     </task>
     <task id="LOCAL−00001" summary="Init commit">
       <option name="closed" value="true" />
@@ -105,7 +106,14 @@
       <option name="presentableId" value="LOCAL−00001" />
       <updated>1796028809116</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL−00002" summary="Read benchmarks into dicts">
+      <option name="closed" value="true" />
+      <created>1796635440534</created>
+      <option name="number" value="LOCAL−00002" />
+      <option name="presentableId" value="LOCAL−00002" />
+      <updated>1796635440534</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -113,7 +121,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Init commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="Init commit" />
+    <MESSAGE value="Read benchmarks into dicts" />
+    <option name="LAST_COMMIT_MESSAGE" value="Read benchmarks into dicts" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

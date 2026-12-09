@@ -1,0 +1,1880 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DewesoftProjectSetup>
+	<ProjectSetup>
+		<Visuals>
+			<CounterFrame>
+				<Grid>
+				</Grid>
+			</CounterFrame>
+			<AnalogInFrame>
+				<Grid>
+					<Version>3</Version>
+					<Columns>
+						<Column Key="Used">
+							<Width>81</Width>
+						</Column>
+						<Column Key="Stored">
+							<Visible>True</Visible>
+							<Width>93</Width>
+						</Column>
+						<Column Key="Name">
+							<Width>165</Width>
+						</Column>
+						<Column Key="Desc">
+							<Visible>True</Visible>
+							<Width>81</Width>
+						</Column>
+						<Column Key="AmplName">
+							<Visible>False</Visible>
+							<Width>87</Width>
+						</Column>
+						<Column Key="Meas">
+							<Width>78</Width>
+						</Column>
+						<Column Key="Range">
+							<Width>133</Width>
+						</Column>
+						<Column Key="PhysQua">
+							<Width>72</Width>
+						</Column>
+						<Column Key="Scale">
+							<Visible>True</Visible>
+							<Width>106</Width>
+						</Column>
+						<Column Key="Offset">
+							<Visible>True</Visible>
+						</Column>
+						<Column Key="Values">
+							<Width>183</Width>
+						</Column>
+						<Column Key="Max">
+							<Width>61</Width>
+						</Column>
+						<Column Key="Zero">
+							<Visible>False</Visible>
+						</Column>
+						<Column Key="TransferRate">
+							<Width>120</Width>
+						</Column>
+						<Column Key="DeviceSN">
+							<Visible>True</Visible>
+						</Column>
+						<Column Key="DeviceDisplayName">
+							<Visible>True</Visible>
+							<Width>98</Width>
+						</Column>
+					</Columns>
+				</Grid>
+				<DaqActions>
+					<DaqAction ID="0"></DaqAction>
+					<DaqAction ID="1"></DaqAction>
+					<DaqAction ID="2"></DaqAction>
+					<DaqAction ID="3"></DaqAction>
+					<DaqAction ID="4"></DaqAction>
+					<DaqAction ID="5"></DaqAction>
+					<DaqAction ID="6">
+						<Enabled>True</Enabled>
+					</DaqAction>
+					<DaqAction ID="17">
+						<Enabled>True</Enabled>
+					</DaqAction>
+					<DaqAction ID="7">
+						<Enabled>True</Enabled>
+					</DaqAction>
+					<DaqAction ID="8">
+						<Enabled>True</Enabled>
+					</DaqAction>
+					<DaqAction ID="25">
+						<Enabled>True</Enabled>
+					</DaqAction>
+					<DaqAction ID="9">
+						<Enabled>True</Enabled>
+					</DaqAction>
+					<DaqAction ID="28">
+						<Enabled>True</Enabled>
+					</DaqAction>
+					<DaqAction ID="10">
+						<Enabled>True</Enabled>
+					</DaqAction>
+					<DaqAction ID="26"></DaqAction>
+					<DaqAction ID="24"></DaqAction>
+					<DaqAction ID="18"></DaqAction>
+					<DaqAction ID="38"></DaqAction>
+					<DaqAction ID="23"></DaqAction>
+					<DaqAction ID="21"></DaqAction>
+					<DaqAction ID="22"></DaqAction>
+					<DaqAction ID="29"></DaqAction>
+					<DaqAction ID="11"></DaqAction>
+					<DaqAction ID="12"></DaqAction>
+					<DaqAction ID="13">
+						<Enabled>True</Enabled>
+					</DaqAction>
+					<DaqAction ID="14">
+						<Enabled>True</Enabled>
+					</DaqAction>
+					<DaqAction ID="15"></DaqAction>
+					<DaqAction ID="16"></DaqAction>
+					<DaqAction ID="19"></DaqAction>
+					<DaqAction ID="20"></DaqAction>
+					<DaqAction ID="27"></DaqAction>
+					<DaqAction ID="31"></DaqAction>
+					<DaqAction ID="32"></DaqAction>
+					<DaqAction ID="35"></DaqAction>
+					<DaqAction ID="36">
+						<Enabled>True</Enabled>
+					</DaqAction>
+				</DaqActions>
+				<PasteSelectionForm>
+					<Width>658</Width>
+					<Height>749</Height>
+					<AutoZero>No</AutoZero>
+					<LPFilter_Type>No</LPFilter_Type>
+					<MeasuredQuantity>Yes</MeasuredQuantity>
+					<ChannelSumEnabled>No</ChannelSumEnabled>
+					<LPFilter_Order>No</LPFilter_Order>
+					<LPFilter_Hz>No</LPFilter_Hz>
+				</PasteSelectionForm>
+				<OpenDAQAIFrame ID="0">
+					<Grid>
+					</Grid>
+				</OpenDAQAIFrame>
+			</AnalogInFrame>
+			<MathFrame>
+				<Grid>
+				</Grid>
+			</MathFrame>
+			<MathInstrument GUID="{084E3C36-B7F4-4E47-958F-73EE26EA86FC}">
+				<ChannelGrid>
+					<Grid>
+					</Grid>
+				</ChannelGrid>
+				<SubChannelGrid>
+					<Grid>
+					</Grid>
+				</SubChannelGrid>
+			</MathInstrument>
+			<SystemMonitorGrid>
+				<Grid>
+					<Columns>
+						<Column Key="Stored">
+							<SortPosition>3</SortPosition>
+						</Column>
+						<Column Key="Name">
+							<SortPosition>2</SortPosition>
+						</Column>
+					</Columns>
+				</Grid>
+			</SystemMonitorGrid>
+			<RemoteConnectionsGrid>
+				<Grid>
+					<Columns>
+						<Column Key="Status">
+							<Width>461</Width>
+						</Column>
+					</Columns>
+				</Grid>
+			</RemoteConnectionsGrid>
+			<ExportFrame></ExportFrame>
+			<CounterChannelSetupForm>
+				<Grid>
+				</Grid>
+			</CounterChannelSetupForm>
+			<AnalogOutFrame>
+				<Grid>
+				</Grid>
+			</AnalogOutFrame>
+		</Visuals>
+		<FilesFolders>
+			<SetupFolder>C:\Users\Public\Documents\Dewesoft\Setups\</SetupFolder>
+			<DataFolder>C:\Users\Public\Documents\Dewesoft\Data\</DataFolder>
+			<ExportFolder>C:\Users\Public\Documents\Dewesoft\Exports\</ExportFolder>
+		</FilesFolders>
+		<Math>
+			<Math Index="{D3DF7DA7-6DE2-4FAA-BEF9-5FE82DF6120D}" Name="2D/3D mapping"></Math>
+			<Math Index="{BB433873-66F8-488C-924B-F71D68506400}" Name="Acoustic weighting filters"></Math>
+			<Math Index="{98534F97-B45D-446B-8E7F-80719C7C1F7A}" Name="C++ script"></Math>
+			<Math Index="{22F81D14-04B8-4AFE-8BBC-3F345F3F453B}" Name="Angle sensor math"></Math>
+			<Math Index="{6341A000-E4E4-46CA-ABC1-39D47254AE52}" Name="Array statistics"></Math>
+			<Math Index="{4DCDE7A8-A9CB-4F78-9C68-A63D4805A128}" Name="Basic statistics"></Math>
+			<Math Index="{1FD767D2-E444-4C0B-B151-CD136BC24A11}" Name="C++ script"></Math>
+			<Math Index="{A54B3EFE-818D-43CE-A45A-E877F43163F3}" Name="CA Ave Math"></Math>
+			<Math Index="{473A4BD9-68D1-491C-BB6D-3D5C6FE55D1B}" Name="CEA Ave Math"></Math>
+			<Math Index="{5E1C6E71-B3CE-4E99-BCC7-9ECF0FA37198}" Name="Custom processing"></Math>
+			<Math Index="{74E8FBB2-38BA-46BC-A56F-5F8D68078390}" Name="Cepstrum"></Math>
+			<Math Index="{186BB978-4148-4889-8369-F00A6E625884}" Name="Classification"></Math>
+			<Math Index="{4DCFE71C-AD48-485B-9CBC-3C6B9BF2DECC}" Name="Combustion noise"></Math>
+			<Math Index="{C987E15A-5FF4-4436-BFD4-CAA5256FFD9A}" Name="Custom processing"></Math>
+			<Math Index="{045F5F0B-BFF8-4963-9B00-8D7EDB184D7A}" Name="Custom processing"></Math>
+			<Math Index="{FB1917C8-60E4-4EAE-95EE-F24828FD25C8}" Name="Correlation"></Math>
+			<Math Index="{84F9F628-DEB4-BA18-45B9-67625105638A}" Name="Counter math"></Math>
+			<Math Index="{08CF0E59-69DC-4C22-8E15-DE751A9EFBEC}" Name="Counting"></Math>
+			<Math Index="{ABC57A20-0B79-48A8-BB52-06CF8A9F265F}" Name="Custom processing"></Math>
+			<Math Index="{8B8BF1EA-EF99-4772-8948-329C5A5405F7}" Name="Decimator"></Math>
+			<Math Index="{73D697FB-508A-410D-9A2D-00C044BFC808}" Name="Delay channel"></Math>
+			<Math Index="{CC1A2511-FCEC-4968-B2A7-F0CC3990C255}" Name="Envelope detection"></Math>
+			<Math Index="{94403985-5941-4B3C-85A3-66144055ADEA}" Name="Exact frequency"></Math>
+			<Math Index="{133A73FF-F272-4C32-8FC2-6459BC4EC418}" Name="FFT"></Math>
+			<Math Index="{9F8B0A31-EEB4-4B4E-BB8B-777B0D13F5AA}" Name="FIR filter"></Math>
+			<Math Index="{E6EED39C-0959-4325-B80F-E05CC02806A5}" Name="Formula"></Math>
+			<Math Index="{8F8CBFEB-6DEA-4CFC-BD59-FF12F9D4CAC8}" Name="Frequency domain filter"></Math>
+			<Math Index="{9A29DF98-DDE1-465C-93BE-E6E5C8627579}" Name="Frequency domain ref. curve"></Math>
+			<Math Index="{EB2E9798-2E54-4D78-9330-AC3CA3D12018}" Name="Frequency integration, derivation"></Math>
+			<Math Index="{931CC988-3ECA-499C-A1F7-B4BA0AAC0062}" Name="Full spectrum"></Math>
+			<Math Index="{3A38D317-6E83-4E35-85AF-74CF77477B7E}" Name="IIR filter"></Math>
+			<Math Index="{F7B71863-00B8-409E-BC8F-ECF7A6BAC804}" Name="Latch value math"></Math>
+			<Math Index="{8EBAE642-E51E-4F9C-9348-8C69AC8F3D0D}" Name="Lookup table"></Math>
+			<Math Index="{AE4338D2-F34E-4F45-8A3A-7A7A9B2AAE65}" Name="Octave analysis"></Math>
+			<Math Index="{D1A311A3-1E6D-4C7B-AFDD-8F68462EA8EA}" Name="Custom processing"></Math>
+			<Math Index="{5CC84449-F11E-4546-8351-676732A99958}" Name="C++ script"></Math>
+			<Math Index="{320E7109-BE82-4C69-96AE-53B31C8108EC}" Name="PID control"></Math>
+			<Math Index="{2DA6D3AC-CB35-4DD8-842D-157DFB7B8F89}" Name="Custom processing"></Math>
+			<Math Index="{EA973C6D-DC78-4F85-A230-66ED9DF8B331}" Name="Custom math"></Math>
+			<Math Index="{6216720C-C702-4702-8E2E-2E461E313E43}" Name="STFT"></Math>
+			<Math Index="{0B922A44-C69A-4480-A0A9-7469AC0E656F}" Name="Scaling"></Math>
+			<Math Index="{12CA7C3B-6343-4093-8B85-6B3C10D20618}" Name="Scope math"></Math>
+			<Math Index="{B114056F-F053-4EDC-B75E-028DBBCF5C57}" Name="Sine processing (COLA)"></Math>
+			<Math Index="{7B7F9692-F672-4BB9-A594-8E316DCF94DD}" Name="Strain rosette"></Math>
+			<Math Index="{AC5CF403-A2C7-407B-AEFB-AE9EB764A50F}" Name="Time integration, derivation"></Math>
+			<Math Index="{925216D9-ABA7-47E5-977A-16877CF0C1AE}" Name="Time reference curve"></Math>
+			<Math Index="{27930F83-82B4-40FC-B55D-073E4AA673E5}" Name="Time reference curve deprecated"></Math>
+			<Math Index="{BFD60E21-6B8C-44DE-8EE3-44F1011E6083}" Name="Time-to-vector transform"></Math>
+			<Math Index="{8E587C3A-CB90-4A3E-8748-F0BFCCE61D96}" Name="Tracking filter"></Math>
+			<Math Index="{93C5D61D-E9E6-42EF-9511-D57D1D8D8471}" Name="Vector reference curve"></Math>
+			<Math Index="{17475631-133C-4355-8DCE-25C550803CB0}" Name="Vector stacking"></Math>
+			<Math Index="{619A1F3D-B283-4083-AC45-657D13A78023}" Name="Vector, matrix constant"></Math>
+			<Math Index="{EC178343-7D46-479A-8FD1-338554F24F3F}" Name="XY reference curve"></Math>
+		</Math>
+		<Trigger>
+			<MulticastTrigger>
+				<InterfaceGUID>{7DA5E9C4-B7CE-4A13-9550-063479F1D044}</InterfaceGUID>
+			</MulticastTrigger>
+		</Trigger>
+		<Export>
+			<Templates></Templates>
+		</Export>
+		<Shortcuts>
+			<Mapping>1</Mapping>
+		</Shortcuts>
+		<ChannelSecurityManager>
+			<SecurityPolicy Name="Default">
+				<SecurityID ID="DEFAULT_PERMISSIONS">
+					<AllowedPermissions>1</AllowedPermissions>
+				</SecurityID>
+			</SecurityPolicy>
+		</ChannelSecurityManager>
+		<Graphics>
+		</Graphics>
+		<CNT></CNT>
+		<Extensions>
+			<Math>
+				<OrderTracking></OrderTracking>
+				<RotorBalancer></RotorBalancer>
+				<CEA></CEA>
+				<Calculus>
+					<DefaultFcLow>4</DefaultFcLow>
+					<DefaultFcHigh>100</DefaultFcHigh>
+				</Calculus>
+				<CounterMath></CounterMath>
+			</Math>
+			<VC>
+				<Graph3d></Graph3d>
+				<GraphXY></GraphXY>
+				<GPSMap></GPSMap>
+				<TextWidget></TextWidget>
+			</VC>
+		</Extensions>
+		<RecentFiles>
+			<File1>C:\Users\Public\Documents\Dewesoft\Setups\Igor_second_project.dxs</File1>
+		</RecentFiles>
+		<SetupModules>
+			<SetupVersion>2</SetupVersion>
+		</SetupModules>
+		<Warnings></Warnings>
+		<Statuses>
+			<StatusItem ID="SetupStatuses">
+				<OrderIndex>0</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="Error">
+				<OrderIndex>1</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="Sync">
+				<OrderIndex>2</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="OVL">
+				<OrderIndex>3</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="DeviceStatus">
+				<OrderIndex>4</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="AbsoluteTime">
+				<OrderIndex>5</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="NET">
+				<OrderIndex>6</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="Calibrate">
+				<OrderIndex>6</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="Storing">
+				<OrderIndex>7</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="PerformanceMonitor">
+				<OrderIndex>8</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="MemoryUsage">
+				<OrderIndex>9</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="DiskSpace">
+				<OrderIndex>10</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="CPU">
+				<OrderIndex>11</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="RefreshRate">
+				<OrderIndex>12</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="VideoUsage">
+				<OrderIndex>13</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="Alarm">
+				<OrderIndex>14</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="MultInstance">
+				<OrderIndex>16</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="CurrentProjectName">
+				<OrderIndex>17</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="DevicesLockStatus">
+				<OrderIndex>18</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="RT_control">
+				<OrderIndex>18</OrderIndex>
+			</StatusItem>
+			<StatusItem ID="LicStatus">
+				<OrderIndex>19</OrderIndex>
+			</StatusItem>
+		</Statuses>
+		<Units>
+			<SIUnitsDefaultName>Dewesoft</SIUnitsDefaultName>
+			<SIUnits>
+				<Unit Name="V">
+					<Label>V</Label>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-3</Time>
+					<Current>-1</Current>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="mV">
+					<Label>mV</Label>
+					<Case>1</Case>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-3</Time>
+					<Current>-1</Current>
+					<Scale>1000</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="uV">
+					<Label>uV</Label>
+					<Case>2</Case>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-3</Time>
+					<Current>-1</Current>
+					<Scale>1000000</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="kV">
+					<Label>kV</Label>
+					<Case>3</Case>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-3</Time>
+					<Current>-1</Current>
+					<Scale>0.00100000004749745</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="MV">
+					<Label>MV</Label>
+					<Case>4</Case>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-3</Time>
+					<Current>-1</Current>
+					<Scale>9.99999997475243E-7</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="A">
+					<Label>A</Label>
+					<Current>1</Current>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="mA">
+					<Label>mA</Label>
+					<Case>2</Case>
+					<Current>1</Current>
+					<Scale>1000</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="uA">
+					<Label>uA</Label>
+					<Case>3</Case>
+					<Current>1</Current>
+					<Scale>1000000</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="kA">
+					<Label>kA</Label>
+					<Case>1</Case>
+					<Current>1</Current>
+					<Scale>0.00100000004749745</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="K">
+					<Label>K</Label>
+					<Temperature>1</Temperature>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="deg.C">
+					<Label>deg.C</Label>
+					<Case>1</Case>
+					<Temperature>1</Temperature>
+					<Scale>1</Scale>
+					<Operator>1</Operator>
+					<Ref>-273.149993896484</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="°C">
+					<Label>°C</Label>
+					<Case>1</Case>
+					<Temperature>1</Temperature>
+					<Scale>1</Scale>
+					<Operator>1</Operator>
+					<Ref>-273.149993896484</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="deg.F">
+					<Label>deg.F</Label>
+					<Case>2</Case>
+					<Temperature>1</Temperature>
+					<Scale>1.79999995231628</Scale>
+					<Operator>1</Operator>
+					<Ref>-255.372222900391</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="°F">
+					<Label>°F</Label>
+					<Case>2</Case>
+					<Temperature>1</Temperature>
+					<Scale>1.79999995231628</Scale>
+					<Operator>1</Operator>
+					<Ref>-255.372222900391</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="mV/V">
+					<Label>mV/V</Label>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-3</Time>
+					<Current>-1</Current>
+					<Scale>1</Scale>
+					<Operator>2</Operator>
+					<Ref>0.00100000004749745</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="um/m">
+					<Label>um/m</Label>
+					<Length>1</Length>
+					<Scale>1</Scale>
+					<Operator>2</Operator>
+					<Ref>9.99999997475243E-7</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="N/mm2">
+					<Label>N/mm2</Label>
+					<Length>-1</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>9.99999997475243E-7</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="N">
+					<Label>N</Label>
+					<Length>1</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="kN">
+					<Label>kN</Label>
+					<Case>1</Case>
+					<Length>1</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>0.00100000004749745</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="kgf">
+					<Label>kgf</Label>
+					<Length>1</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>0.101971618831158</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="lbf">
+					<Label>lbf</Label>
+					<Case>2</Case>
+					<Length>1</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>0.224800005555153</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="m">
+					<Label>m</Label>
+					<Length>1</Length>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="km">
+					<Label>km</Label>
+					<Case>1</Case>
+					<Length>1</Length>
+					<Scale>0.00100000004749745</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="dm">
+					<Label>dm</Label>
+					<Case>1</Case>
+					<Length>1</Length>
+					<Scale>100</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="cm">
+					<Label>cm</Label>
+					<Case>2</Case>
+					<Length>1</Length>
+					<Scale>100</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="mm">
+					<Label>mm</Label>
+					<Case>4</Case>
+					<Length>1</Length>
+					<Scale>1000</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="um">
+					<Label>um</Label>
+					<Case>5</Case>
+					<Length>1</Length>
+					<Scale>1000000</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="μm">
+					<Label>μm</Label>
+					<Case>6</Case>
+					<Length>1</Length>
+					<Scale>1000000</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="mi">
+					<Label>mi</Label>
+					<Case>8</Case>
+					<Length>1</Length>
+					<Scale>0.000621371204033494</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="ft">
+					<Label>ft</Label>
+					<Case>9</Case>
+					<Length>1</Length>
+					<Scale>3.28083992004395</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="in">
+					<Label>in</Label>
+					<Case>10</Case>
+					<Length>1</Length>
+					<Scale>0.0253999996930361</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="m/s">
+					<Label>m/s</Label>
+					<Length>1</Length>
+					<Time>-1</Time>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="mm/s">
+					<Label>mm/s</Label>
+					<Case>1</Case>
+					<Length>1</Length>
+					<Time>-1</Time>
+					<Scale>1000</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="km/h">
+					<Label>km/h</Label>
+					<Case>2</Case>
+					<Length>1</Length>
+					<Time>-1</Time>
+					<Scale>3.59999990463257</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="kph">
+					<Label>kph</Label>
+					<Case>3</Case>
+					<Length>1</Length>
+					<Time>-1</Time>
+					<Scale>3.59999990463257</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="mi/h">
+					<Label>mi/h</Label>
+					<Case>4</Case>
+					<Length>1</Length>
+					<Time>-1</Time>
+					<Scale>2.23693633079529</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="mph">
+					<Label>mph</Label>
+					<Case>5</Case>
+					<Length>1</Length>
+					<Time>-1</Time>
+					<Scale>2.23693633079529</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="m/s2">
+					<Label>m/s2</Label>
+					<Length>1</Length>
+					<Time>-2</Time>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="m/s^2">
+					<Label>m/s^2</Label>
+					<Case>1</Case>
+					<Length>1</Length>
+					<Time>-2</Time>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="m/s²">
+					<Label>m/s²</Label>
+					<Case>2</Case>
+					<Length>1</Length>
+					<Time>-2</Time>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="g">
+					<Label>g</Label>
+					<Case>3</Case>
+					<Length>1</Length>
+					<Time>-2</Time>
+					<Scale>0.101971998810768</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="ga">
+					<Label>ga</Label>
+					<Case>4</Case>
+					<Length>1</Length>
+					<Time>-2</Time>
+					<Scale>0.101971998810768</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="Pa">
+					<Label>Pa</Label>
+					<Length>-1</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1.99999994947575E-5</LogRef>
+				</Unit>
+				<Unit Name="bar">
+					<Label>bar</Label>
+					<Length>-1</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>9.99999974737875E-6</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="mbar">
+					<Label>mbar</Label>
+					<Case>1</Case>
+					<Length>-1</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>0.00999999977648258</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="psi">
+					<Label>psi</Label>
+					<Case>2</Case>
+					<Length>-1</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>0.000145037731272168</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="Pa">
+					<Label>Pa</Label>
+					<Case>3</Case>
+					<Length>-1</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1.99999994947575E-5</LogRef>
+				</Unit>
+				<Unit Name="Ohm">
+					<Label>Ohm</Label>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-3</Time>
+					<Current>-2</Current>
+					<Scale>1000000</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="kOhm">
+					<Label>kOhm</Label>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-3</Time>
+					<Current>-2</Current>
+					<Scale>1000</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="MOhm">
+					<Label>MOhm</Label>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-3</Time>
+					<Current>-2</Current>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="Ω">
+					<Label>Ω</Label>
+					<Case>1</Case>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-3</Time>
+					<Current>-2</Current>
+					<Scale>1000000</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="Nm">
+					<Label>Nm</Label>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="kNm">
+					<Label>kNm</Label>
+					<Case>1</Case>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>0.00100000004749745</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="kg">
+					<Label>kg</Label>
+					<Mass>1</Mass>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="g">
+					<Label>g</Label>
+					<Case>1</Case>
+					<Mass>1</Mass>
+					<Scale>1000</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="t">
+					<Label>t</Label>
+					<Case>2</Case>
+					<Mass>1</Mass>
+					<Scale>0.00100000004749745</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="lb">
+					<Label>lb</Label>
+					<Case>3</Case>
+					<Mass>1</Mass>
+					<Scale>2.20462250709534</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="deg">
+					<Label>deg</Label>
+					<Angle>1</Angle>
+					<Scale>57.2957992553711</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="rad">
+					<Label>rad</Label>
+					<Case>1</Case>
+					<Angle>1</Angle>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="Hz">
+					<Label>Hz</Label>
+					<Time>-1</Time>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="rpm">
+					<Label>rpm</Label>
+					<Case>1</Case>
+					<Time>-1</Time>
+					<Scale>60</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="rad/s">
+					<Label>rad/s</Label>
+					<Case>2</Case>
+					<Angle>1</Angle>
+					<Time>-1</Time>
+					<Scale>6.28318405151367</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="kg/s">
+					<Label>kg/s</Label>
+					<Mass>1</Mass>
+					<Time>-1</Time>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="kg/min">
+					<Label>kg/min</Label>
+					<Mass>1</Mass>
+					<Time>-1</Time>
+					<Scale>60</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="kg/h">
+					<Label>kg/h</Label>
+					<Mass>1</Mass>
+					<Time>-1</Time>
+					<Scale>3600</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="m3/s">
+					<Label>m3/s</Label>
+					<Length>3</Length>
+					<Time>-1</Time>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="m3/min">
+					<Label>m3/min</Label>
+					<Case>1</Case>
+					<Length>3</Length>
+					<Time>-1</Time>
+					<Scale>60</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="m3/h">
+					<Label>m3/h</Label>
+					<Case>2</Case>
+					<Length>3</Length>
+					<Time>-1</Time>
+					<Scale>3600</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="%">
+					<Label>%</Label>
+					<Scale>1</Scale>
+					<Operator>2</Operator>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="W">
+					<Label>W</Label>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-3</Time>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>9.99999996004197E-13</LogRef>
+				</Unit>
+				<Unit Name="kW">
+					<Label>kW</Label>
+					<Case>1</Case>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-3</Time>
+					<Scale>0.00100000004749745</Scale>
+					<Ref>1</Ref>
+					<LogRef>9.99999996004197E-13</LogRef>
+				</Unit>
+				<Unit Name="MW">
+					<Label>MW</Label>
+					<Case>2</Case>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-3</Time>
+					<Scale>9.99999997475243E-7</Scale>
+					<Ref>1</Ref>
+					<LogRef>9.99999996004197E-13</LogRef>
+				</Unit>
+				<Unit Name="J">
+					<Label>J</Label>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="kJ">
+					<Label>kJ</Label>
+					<Case>1</Case>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>0.00100000004749745</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="MJ">
+					<Label>MJ</Label>
+					<Case>2</Case>
+					<Length>2</Length>
+					<Mass>1</Mass>
+					<Time>-2</Time>
+					<Scale>9.99999997475243E-7</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="cd">
+					<Label>cd</Label>
+					<Light>1</Light>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="s">
+					<Label>s</Label>
+					<Time>1</Time>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="min">
+					<Label>min</Label>
+					<Time>1</Time>
+					<Scale>60</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="h">
+					<Label>h</Label>
+					<Time>1</Time>
+					<Scale>3600</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="pC">
+					<Label>pC</Label>
+					<Time>1</Time>
+					<Current>1</Current>
+					<Scale>999999995904</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+				<Unit Name="C">
+					<Label>C</Label>
+					<Case>1</Case>
+					<Time>1</Time>
+					<Current>1</Current>
+					<Scale>1</Scale>
+					<Ref>1</Ref>
+					<LogRef>1</LogRef>
+				</Unit>
+			</SIUnits>
+		</Units>
+		<DecimalPlaces></DecimalPlaces>
+	</ProjectSetup>
+	<Devices>
+		<RealMeasurement>
+			<Device Type="openDAQ">
+				<RootDevice>
+					<DewesoftInstance>True</DewesoftInstance>
+					<Index>0</Index>
+					<DisplayName>Local system</DisplayName>
+					<Info>
+						<Name>DewesoftX</Name>
+						<Location>DWS-09172</Location>
+						<Manufacturer>Dewesoft</Manufacturer>
+						<Model>DewesoftX</Model>
+						<SoftwareRevision>2026.3 (64-bit)</SoftwareRevision>
+						<SerialNumber>DSX62269797</SerialNumber>
+						<Position>0</Position>
+						<ConnectionMethod>2</ConnectionMethod>
+					</Info>
+					<Synchronization>
+						<CurrentSlaveMode>0</CurrentSlaveMode>
+						<CurrentSourceMode>0</CurrentSourceMode>
+					</Synchronization>
+				</RootDevice>
+			</Device>
+			<Hardware></Hardware>
+			<ExternalClock>
+				<Synchronization>
+					<CurrentSlaveMode>3</CurrentSlaveMode>
+					<CurrentSourceMode>4</CurrentSourceMode>
+				</Synchronization>
+			</ExternalClock>
+			<Device Type="MultiDevice">
+				<Interface ID="{A64D011E-EBE2-4F92-B094-5DF0B799A896}"></Interface>
+				<Interface ID="{1C931CE3-4BBC-4429-9A33-9841AA7AF94B}"></Interface>
+				<Interface ID="{E3980EAB-ACAF-4796-9B5E-A8542A1542AF}"></Interface>
+				<Interface ID="{CB1B3E7D-5E1E-4538-B965-7CAD571EE55A}">
+					<InterfacePorts></InterfacePorts>
+				</Interface>
+				<Interface ID="{9984D32B-C0C3-4B10-B004-1D963AB942E0}"></Interface>
+				<Card Index="0">
+					<DeviceName>SIRIUSi-CDI</DeviceName>
+					<DeviceSerialNumber>D000000150</DeviceSerialNumber>
+					<FirmwareVersion>8.0.43.150</FirmwareVersion>
+					<ClockMode>3</ClockMode>
+					<VCXOValue>10744</VCXOValue>
+				</Card>
+				<Card Index="1">
+					<DeviceName>SBOX-SYNC-JUNCTION-GPS</DeviceName>
+					<DeviceSerialNumber>DA22371142</DeviceSerialNumber>
+					<FirmwareVersion>0.57</FirmwareVersion>
+				</Card>
+			</Device>
+			<Device Type="AI">
+				<DaqType>DEWESOFT_MD</DaqType>
+				<Card Index="0">
+					<Name>SIRIUSi-CDI</Name>
+					<SerialNumber>D000000150</SerialNumber>
+					<MaxChannels>8</MaxChannels>
+					<FirmwareVersion>8.0.43.150</FirmwareVersion>
+					<AIResolution>24</AIResolution>
+					<MaxSampling>200000</MaxSampling>
+				</Card>
+				<Amplifiers>
+					<Interface Type="DEWESOFTDAQ_INTERFACE">
+						<Use_DEWEUSB_AMPLIFIER>True</Use_DEWEUSB_AMPLIFIER>
+						<Use_DEWEECAT_AMPLIFIER>True</Use_DEWEECAT_AMPLIFIER>
+						<Use_DEWERT_AMPLIFIER>True</Use_DEWERT_AMPLIFIER>
+						<Use_DEWE_OPEN_DAQ_AMPLIFIER>True</Use_DEWE_OPEN_DAQ_AMPLIFIER>
+						<Use_MSI_AMPLIFIER>True</Use_MSI_AMPLIFIER>
+					</Interface>
+					<Slot Index="0">
+						<Amplifier Index="0" Type="DEWEUSB_AMPLIFIER">
+							<Name>SIRIUS-ACC</Name>
+							<SerialNr>D0073B1AEA</SerialNr>
+							<Revision>1.4.0.0</Revision>
+							<Firmware>2.0</Firmware>
+							<CalDate>17.11.2026</CalDate>
+							<AmplStruct>
+								<Gain>20</Gain>
+								<NoOfRanges>1</NoOfRanges>
+								<Ranges>15;100;1;1;1;1;1;1;1;1;1;1;1;1;1;1</Ranges>
+								<NrHPFilters>1</NrHPFilters>
+								<HPFilterRanges>8;1000;0;0;0;0;0;0;0</HPFilterRanges>
+							</AmplStruct>
+						</Amplifier>
+						<Amplifier Index="1" Type="MSI_AMPLIFIER"></Amplifier>
+					</Slot>
+					<Slot Index="1">
+						<Amplifier Index="0" Type="DEWEUSB_AMPLIFIER">
+							<Name>SIRIUS-ACC-CNT</Name>
+							<SerialNr>D0073B1AEB</SerialNr>
+							<Revision>1.4.0.0</Revision>
+							<Firmware>2.0</Firmware>
+							<CalDate>17.11.2026</CalDate>
+							<AmplStruct>
+								<Gain>20</Gain>
+								<NoOfRanges>1</NoOfRanges>
+								<Ranges>15;100;1;1;1;1;1;1;1;1;1;1;1;1;1;1</Ranges>
+								<NrHPFilters>1</NrHPFilters>
+								<HPFilterRanges>8;1000;0;0;0;0;0;0;0</HPFilterRanges>
+							</AmplStruct>
+						</Amplifier>
+						<Amplifier Index="1" Type="MSI_AMPLIFIER">
+							<TedsDevice>
+								<FamilyCode>45</FamilyCode>
+								<SerialNr>4D000046EC0D192D</SerialNr>
+								<OTP_PageData0>0</OTP_PageData0>
+								<PageData0>31;35;192;251;130;16;7;130;0;100;192;131;119;4;102;116;164;190;169;72;234;24;74;16;3;109;65;128;3;0;0;0</PageData0>
+								<PageChkSum0>1;40</PageChkSum0>
+								<PageData1>0</PageData1>
+								<PageChkSum1>0</PageChkSum1>
+								<PageData2>0</PageData2>
+								<PageChkSum2>0</PageChkSum2>
+								<PageData3>0</PageData3>
+								<PageChkSum3>0</PageChkSum3>
+							</TedsDevice>
+						</Amplifier>
+					</Slot>
+					<Slot Index="2">
+						<Amplifier Index="0" Type="DEWEUSB_AMPLIFIER">
+							<Name>SIRIUS-STG</Name>
+							<SerialNr>D00904E250</SerialNr>
+							<Revision>1.5.0.0</Revision>
+							<Firmware>1.17</Firmware>
+							<CalDate>17.11.2026</CalDate>
+							<AmplStruct>
+								<Gain>20</Gain>
+								<NoOfRanges>4</NoOfRanges>
+								<Ranges>15;500;100;10;1;1;1;1;1;1;1;1;1;1;1;1</Ranges>
+								<NrFilters>2</NrFilters>
+								<FilterRanges>4;10000;500;1;1</FilterRanges>
+								<STG_Ext_Version>1</STG_Ext_Version>
+								<STG_Ext_V_Range>200</STG_Ext_V_Range>
+								<STG_Ext_A_Range>44</STG_Ext_A_Range>
+								<STG_Voltage>306</STG_Voltage>
+								<NoOfIntShunts>2</NoOfIntShunts>
+								<IntShunts>3;59880;175000;0</IntShunts>
+							</AmplStruct>
+							<InternalShunts Count="2">
+								<ShuntResistance0>59880</ShuntResistance0>
+								<ShuntResistance1>175000</ShuntResistance1>
+							</InternalShunts>
+						</Amplifier>
+						<Amplifier Index="1" Type="MSI_AMPLIFIER"></Amplifier>
+					</Slot>
+					<Slot Index="3">
+						<Amplifier Index="0" Type="DEWEUSB_AMPLIFIER">
+							<Name>SIRIUS-STG-M</Name>
+							<SerialNr>D0086C4BBA</SerialNr>
+							<Revision>2.5.0.1</Revision>
+							<Firmware>2.2</Firmware>
+							<CalDate>17.11.2026</CalDate>
+							<AmplStruct>
+								<Gain>20</Gain>
+								<NoOfRanges>4</NoOfRanges>
+								<Ranges>15;100;10;1;0.5;1;1;1;1;1;1;1;1;1;1;1</Ranges>
+								<NrFilters>2</NrFilters>
+								<FilterRanges>4;10000;500;1;1</FilterRanges>
+								<DACNoOfRanges>1</DACNoOfRanges>
+								<DACRanges>5;1;1;1;1;1</DACRanges>
+								<STG_Ext_Version>1</STG_Ext_Version>
+								<STG_Ext_V_Range>120</STG_Ext_V_Range>
+								<STG_Ext_A_Range>44</STG_Ext_A_Range>
+								<STG_Voltage>101</STG_Voltage>
+								<NoOfIntShunts>1</NoOfIntShunts>
+								<IntShunts>3;100000;NAN;NAN</IntShunts>
+							</AmplStruct>
+							<InternalShunts Count="1">
+								<ShuntResistance0>100000</ShuntResistance0>
+							</InternalShunts>
+						</Amplifier>
+						<Amplifier Index="1" Type="MSI_AMPLIFIER"></Amplifier>
+					</Slot>
+					<Slot Index="4">
+						<Amplifier Index="0" Type="DEWEUSB_AMPLIFIER">
+							<Name>SIRIUS-STG-S</Name>
+							<SerialNr>D00DCB1121</SerialNr>
+							<Revision>3.3.0.0</Revision>
+							<Firmware>2.1</Firmware>
+							<CalDate>17.11.2026</CalDate>
+							<AmplStruct>
+								<Gain>20</Gain>
+								<NoOfRanges>4</NoOfRanges>
+								<Ranges>15;100;10;1;0.100000001490116;1;1;1;1;1;1;1;1;1;1;1</Ranges>
+								<NrFilters>2</NrFilters>
+								<FilterRanges>4;10000;500;1;1</FilterRanges>
+								<STG_Ext_Version>1</STG_Ext_Version>
+								<STG_Ext_V_Range>120</STG_Ext_V_Range>
+								<STG_Ext_A_Range>44</STG_Ext_A_Range>
+								<NoOfIntShunts>1</NoOfIntShunts>
+								<IntShunts>3;100000;1;1</IntShunts>
+							</AmplStruct>
+							<InternalShunts Count="1">
+								<ShuntResistance0>100000</ShuntResistance0>
+							</InternalShunts>
+						</Amplifier>
+						<Amplifier Index="1" Type="MSI_AMPLIFIER"></Amplifier>
+					</Slot>
+					<Slot Index="5">
+						<Amplifier Index="0" Type="DEWEUSB_AMPLIFIER">
+							<Name>SIRIUS-MUL</Name>
+							<SerialNr>D0086C401F</SerialNr>
+							<Revision>2.5.0.0</Revision>
+							<Firmware>2.2</Firmware>
+							<CalDate>17.11.2026</CalDate>
+							<AmplStruct>
+								<Gain>20</Gain>
+								<NoOfRanges>4</NoOfRanges>
+								<Ranges>15;100;10;1;0.5;1;1;1;1;1;1;1;1;1;1;1</Ranges>
+								<NrFilters>2</NrFilters>
+								<FilterRanges>4;10000;500;1;1</FilterRanges>
+								<DACNoOfRanges>1</DACNoOfRanges>
+								<DACRanges>5;1;1;1;1;1</DACRanges>
+								<STG_Ext_Version>1</STG_Ext_Version>
+								<STG_Ext_V_Range>120</STG_Ext_V_Range>
+								<STG_Ext_A_Range>44</STG_Ext_A_Range>
+								<STG_Voltage>93</STG_Voltage>
+								<NoOfIntShunts>1</NoOfIntShunts>
+								<IntShunts>3;100000;NAN;NAN</IntShunts>
+							</AmplStruct>
+							<InternalShunts Count="1">
+								<ShuntResistance0>100000</ShuntResistance0>
+							</InternalShunts>
+						</Amplifier>
+						<Amplifier Index="1" Type="MSI_AMPLIFIER"></Amplifier>
+					</Slot>
+					<Slot Index="6">
+						<Amplifier Index="0" Type="DEWEUSB_AMPLIFIER">
+							<Name>SIRIUS-HV</Name>
+							<SerialNr>D007D3A99F</SerialNr>
+							<Revision>1.3.0.0</Revision>
+							<Firmware>1.4</Firmware>
+							<CalDate>17.11.2026</CalDate>
+							<AmplStruct>
+								<Gain>20</Gain>
+								<NoOfRanges>1</NoOfRanges>
+								<Ranges>15;10000;1;1;1;1;1;1;1;1;1;1;1;1;1;1</Ranges>
+								<NrFilters>2</NrFilters>
+								<FilterRanges>4;10000;500;1;1</FilterRanges>
+							</AmplStruct>
+						</Amplifier>
+						<Amplifier Index="1" Type="MSI_AMPLIFIER"></Amplifier>
+					</Slot>
+					<Slot Index="7">
+						<Amplifier Index="0" Type="DEWEUSB_AMPLIFIER">
+							<Name>SIRIUS-STG</Name>
+							<SerialNr>D0073A1911</SerialNr>
+							<Revision>1.5.0.0</Revision>
+							<Firmware>1.17</Firmware>
+							<CalDate>17.11.2026</CalDate>
+							<AmplStruct>
+								<Gain>20</Gain>
+								<NoOfRanges>4</NoOfRanges>
+								<Ranges>15;500;100;10;1;1;1;1;1;1;1;1;1;1;1;1</Ranges>
+								<NrFilters>2</NrFilters>
+								<FilterRanges>4;10000;500;1;1</FilterRanges>
+								<STG_Ext_Version>1</STG_Ext_Version>
+								<STG_Ext_V_Range>200</STG_Ext_V_Range>
+								<STG_Ext_A_Range>44</STG_Ext_A_Range>
+								<STG_Voltage>283</STG_Voltage>
+								<NoOfIntShunts>2</NoOfIntShunts>
+								<IntShunts>3;59880;175000;0</IntShunts>
+							</AmplStruct>
+							<InternalShunts Count="2">
+								<ShuntResistance0>59880</ShuntResistance0>
+								<ShuntResistance1>175000</ShuntResistance1>
+							</InternalShunts>
+						</Amplifier>
+						<Amplifier Index="1" Type="MSI_AMPLIFIER"></Amplifier>
+					</Slot>
+				</Amplifiers>
+			</Device>
+			<Device Type="CNT">
+				<Card Index="0">
+					<Name>SIRIUSi-CDI</Name>
+					<SerialNumber>D000000150</SerialNumber>
+					<MaxChannels>9</MaxChannels>
+					<FirmwareVersion>8.0.43.150</FirmwareVersion>
+					<CNTSyncCh>1</CNTSyncCh>
+				</Card>
+				<Slot Index="0">
+					<CounterType>3</CounterType>
+					<CntHWType>8</CntHWType>
+					<DICount>3</DICount>
+				</Slot>
+				<Slot Index="1">
+					<CounterType>3</CounterType>
+					<CntHWType>8</CntHWType>
+					<DICount>3</DICount>
+				</Slot>
+				<Slot Index="2">
+					<CounterType>3</CounterType>
+					<CntHWType>8</CntHWType>
+					<DICount>3</DICount>
+				</Slot>
+				<Slot Index="3">
+					<CounterType>3</CounterType>
+					<CntHWType>8</CntHWType>
+					<DICount>3</DICount>
+				</Slot>
+				<Slot Index="4">
+					<CounterType>3</CounterType>
+					<CntHWType>8</CntHWType>
+					<DICount>3</DICount>
+				</Slot>
+				<Slot Index="5">
+					<CounterType>3</CounterType>
+					<CntHWType>8</CntHWType>
+					<DICount>3</DICount>
+				</Slot>
+				<Slot Index="6">
+					<CounterType>3</CounterType>
+					<CntHWType>8</CntHWType>
+					<DICount>3</DICount>
+				</Slot>
+				<Slot Index="7">
+					<CounterType>3</CounterType>
+					<CntHWType>8</CntHWType>
+					<DICount>3</DICount>
+				</Slot>
+				<Slot Index="8">
+					<CounterType>3</CounterType>
+					<CntHWType>8</CntHWType>
+					<DICount>3</DICount>
+				</Slot>
+			</Device>
+			<Device Type="DaqOut">
+				<Card Index="0">
+					<Name>SIRIUSi-CDI</Name>
+					<SerialNumber>D000000150</SerialNumber>
+					<MaxChannels>9</MaxChannels>
+					<FirmwareVersion>8.0.43.150</FirmwareVersion>
+				</Card>
+			</Device>
+			<Device Type="CANs">
+				<CAN Name="DEWESOFT_MD">
+					<Enabled>True</Enabled>
+					<CanType>Dewesoft driver</CanType>
+					<SetupVersion>1</SetupVersion>
+					<Port Index="0">
+						<CardType>SIRIUSi-CDI</CardType>
+						<SerialNr>D000000150</SerialNr>
+						<InterfaceName>USB</InterfaceName>
+						<TranscieverType>SN65HVD235</TranscieverType>
+					</Port>
+					<Card Index="0">
+						<SerialNumber>D000000150</SerialNumber>
+						<FirmwareVersion>8.0.43.150</FirmwareVersion>
+					</Card>
+				</CAN>
+			</Device>
+			<Device Type="Timing">
+				<TimingType>DEWESOFT_MD</TimingType>
+			</Device>
+			<Device Type="AO">
+				<AOType>DEWESOFT_MD</AOType>
+				<UseHardSync>True</UseHardSync>
+				<Card Index="0">
+					<CardName>SIRIUSi-CDI</CardName>
+					<SerialNumber>D000000150</SerialNumber>
+					<FirmwareVersion>8.0.43.150</FirmwareVersion>
+					<AOChannels>8</AOChannels>
+					<AOBits>24</AOBits>
+					<AORate>200000</AORate>
+				</Card>
+			</Device>
+			<Device Type="NET">
+				<StartingPort>9001</StartingPort>
+				<AllowRemoteConnections>True</AllowRemoteConnections>
+				<AllowConnectionToMaster>2</AllowConnectionToMaster>
+				<AllowMasterConnectionWhileStoring>True</AllowMasterConnectionWhileStoring>
+			</Device>
+			<OpenDAQ></OpenDAQ>
+			<Device Type="Video">
+				<AVIOptions>
+					<ScreenIndex>0</ScreenIndex>
+					<FrameRate>1</FrameRate>
+					<Options Type="ExportDWVideo">
+						<Compression>1</Compression>
+					</Options>
+				</AVIOptions>
+			</Device>
+			<Device Type="RTC">
+				<Controllers></Controllers>
+			</Device>
+		</RealMeasurement>
+	</Devices>
+	<Imports>
+		<Import Index="{057AD67C-C4A8-46F4-A317-A3E67932ECBD}" Type="CustomImport">
+			<GUID>{057AD67C-C4A8-46F4-A317-A3E67932ECBD}</GUID>
+			<Name>ASAM ODS Import plugin</Name>
+			<FileName>AsamOdsImport64.imp</FileName>
+			<Version>1.0.19</Version>
+			<Vendor>Dewesoft</Vendor>
+			<Extension>atfx</Extension>
+		</Import>
+		<Import Index="{067D8D1B-0C1E-4996-8AB0-61689DF63600}" Type="CustomImport">
+			<GUID>{067D8D1B-0C1E-4996-8AB0-61689DF63600}</GUID>
+			<Name>Text Files</Name>
+			<FileName>TxtImport64.imp</FileName>
+			<Version>3.2.15</Version>
+			<Vendor>Dewesoft</Vendor>
+			<Extension>txt</Extension>
+		</Import>
+		<Import Index="{DC3E3418-BE06-4A5F-AF6E-1E8D0B31BB09}" Type="CustomImport">
+			<GUID>{DC3E3418-BE06-4A5F-AF6E-1E8D0B31BB09}</GUID>
+			<Name>Historian Importer</Name>
+			<FileName>HistorianImporter_64.imp</FileName>
+			<Version>2.4.1</Version>
+			<Vendor>Dewesoft</Vendor>
+		</Import>
+	</Imports>
+	<Licensing Version="2.0">
+		<License ID="DWL-HR7A-BK3A-U111">
+			<Options>
+				<Item GUID="{BD30BABF-67BA-4759-9FB5-B9E6839FCE16}" Name="MAC">
+					<Code Value="00-15-5D-A5-64-1C"></Code>
+					<Code Value="30-1F-9A-10-11-E2"></Code>
+					<Code Value="30-1F-9A-10-11-E3"></Code>
+					<Code Value="00-E0-4B-7F-BE-0C"></Code>
+					<Code Value="70-1A-B8-FB-2D-CD"></Code>
+					<Code Value="70-1A-B8-FB-2D-CC"></Code>
+				</Item>
+				<Item GUID="{2E5E11C1-78FD-4C6D-86A5-96CD982A21AE}" Name="CAN">
+					<Code Value="D017F36C8B"></Code>
+				</Item>
+				<Item GUID="{70BC5B8D-94B2-4E63-8865-6B05005B5196}" Name="DaqCards">
+					<Code Value="D017F36C8B"></Code>
+				</Item>
+				<Item GUID="{831F7075-F10F-4CB8-9C6E-C643B687578F}" Name="Sound Quality"></Item>
+				<Item GUID="{87288D4F-A91B-4F5B-9226-C010CE2AB77F}" Name="OLD OBDII vehicle bus support"></Item>
+				<Item GUID="{057AD67C-C4A8-46F4-A317-A3E67932ECBD}" Name="ASAM ODS Import"></Item>
+				<Item GUID="DSStatistics" Name="RT Basic statistics"></Item>
+				<Item GUID="DSTrdp" Name="RT TRDP"></Item>
+				<Item GUID="{E8850994-6F85-4220-BF5C-8182E8F8ADEF}" Name="2-channel function generator (not for Dewesoft devices)"></Item>
+				<Item GUID="DSStoringCh10" Name="RT Chapter 10 storing"></Item>
+				<Item GUID="{E7FA30F8-8067-4F5E-8D7E-C13AB62810DA}" Name="PCM output"></Item>
+				<Item GUID="{ED2AD791-668E-4952-8FFF-7B54176498C4}" Name="XSens MT"></Item>
+				<Item GUID="{88988897-E056-40E7-AD02-3C968BF55937}" Name="OLD OPC Client"></Item>
+				<Item GUID="{FA3F0E4F-E45F-414D-8C2A-BCA076D130D9}" Name="DCOM"></Item>
+				<Item GUID="{EAD0C2D4-0775-4486-9C81-CEBB4640CE99}" Name="Excel writer plugin"></Item>
+				<Item GUID="{B292BCD8-5606-46EC-B0A9-2ED924EEA51B}" Name="Brake test"></Item>
+				<Item GUID="{B3522AF7-5A23-46BB-BC3C-20FB5F2E437B}" Name="Phantom hi-speed cameras plugin"></Item>
+				<Item GUID="{09FC95F3-18B1-41AE-A44E-DD4D0719614A}" Name="Sound power plugin"></Item>
+				<Item GUID="{DC3E3418-BE06-4A5F-AF6E-1E8D0B31BB09}" Name="Historian importer"></Item>
+				<Item GUID="{57ABF011-0CFD-4A19-A9F2-02F6FDF40CEF}" Name="Thermodynamics plugin"></Item>
+				<Item GUID="{49F313CA-8EED-435C-A44C-75CD82EAB826}" Name="Scanivalve"></Item>
+				<Item GUID="DSSerial" Name="RT Serial"></Item>
+				<Item GUID="{B114056F-F053-4EDC-B75E-028DBBCF5C57}" Name="Sine processing (COLA)"></Item>
+				<Item GUID="{EC8701C6-369C-4CE5-B4CF-3EF1E608AA6D}" Name="DS-GYRO3"></Item>
+				<Item GUID="{510DB8B4-BAEE-4C2D-B955-9A90455B4BA5}" Name="Notifier"></Item>
+				<Item GUID="{615B5968-4054-47C5-ABAB-0A2FB0986843}" Name="XCP-on-Ethernet interface driver"></Item>
+				<Item GUID="{A9C79CEF-3A72-40F8-9D49-36FE0BFCDF8F}" Name="NMEA Weather Station plugin"></Item>
+				<Item GUID="{EBC129BB-DB9A-46EE-9A90-BDBE23BA98F0}" Name="Historian client"></Item>
+				<Item GUID="{0FCF467A-5ECA-4949-9C52-9050E718AC33}" Name="AO"></Item>
+				<Item GUID="{476F2F26-8B06-41BB-9190-F6CCA1BDF7ED}" Name="Modal analysis (FRF)"></Item>
+				<Item GUID="{856904AF-B90D-4CDB-93F4-3B1F151887A0}" Name="OPC-UA client"></Item>
+				<Item GUID="{98780A56-9B9E-4C65-BB0A-019413A99314}" Name="Combustion Analysis - Base "></Item>
+				<Item GUID="{7A4B3589-5744-4009-BDCB-0B16B71464E6}" Name="Vehicle Dynamics (VTS)"></Item>
+				<Item GUID="{BACEA4E1-2E6E-44F7-994C-D3364AFB93CA}" Name="Combustion analysis option 3"></Item>
+				<Item GUID="{8FFEE3C9-6B3A-4112-8879-F2F67FC85A04}" Name="Combustion analysis option 2"></Item>
+				<Item GUID="{2C548ADB-71DA-4F07-A413-7ECA93FF8FB7}" Name="OxTS"></Item>
+				<Item GUID="DSHistorianPublisher" Name="RT Historian publisher"></Item>
+				<Item GUID="DSFormula" Name="RT Formula"></Item>
+				<Item GUID="DSTrackingFilter" Name="RT Tracking filter"></Item>
+				<Item GUID="{25DF77CE-AAC1-4E93-A76F-AFB7B72CFEF2}" Name="Polygon for vehicle analysis"></Item>
+				<Item GUID="{C54EED7F-248A-4E3B-8002-9166F8431777}" Name="Orbit Analysis"></Item>
+				<Item GUID="{E84E4F26-1E75-48B1-A60B-A239C195E248}" Name="DS-IMU"></Item>
+				<Item GUID="{4DCFE71C-AD48-485B-9CBC-3C6B9BF2DECC}" Name="Combustion Noise"></Item>
+				<Item GUID="{3AC707FC-5154-4BE6-938A-16809797CFD7}" Name="ADMA Ethernet"></Item>
+				<Item GUID="{0FB43E15-DA25-4278-85D4-94A8AF6B8E62}" Name="FFT analyzer"></Item>
+				<Item GUID="{570174F8-93E7-4491-8D17-D782B2D23E6D}" Name="Modal Analysis"></Item>
+				<Item GUID="{8A5EA3F7-2EA2-41F1-A2E7-1BB2A487B1AE}" Name="Gantner plugin"></Item>
+				<Item GUID="{B0398059-965A-4517-9BE4-545575E8144F}" Name="Protocol Communication Plugin"></Item>
+				<Item GUID="{936E655A-55F4-40E7-9A63-E0F07153AB7E}" Name="Sound Intensity Plugin"></Item>
+				<Item GUID="{38909C62-C671-489D-9932-0DAFA22E9C06}" Name="Tracking filter (Dewesoft 7.1 only)"></Item>
+				<Item GUID="{0BEC4A41-B2FB-4804-A181-CC82085131FC}" Name="OPC-UA server"></Item>
+				<Item GUID="{9B53E988-8814-46DB-97C9-36831C311E4D}" Name="Gyro platform - GeneSys ADMA-CAN"></Item>
+				<Item GUID="{E9BB6CA2-9EAA-419F-92E7-90B61346F45B}" Name="LIN bus"></Item>
+				<Item GUID="{F0464DA6-EE4D-4F15-BE5E-B10DAD805F4C}" Name="GRS-1 plugin"></Item>
+				<Item GUID="{636D4CE1-B6B1-4517-A966-9677E515339F}" Name="Kistler KiRoad interface plugin"></Item>
+				<Item GUID="DSStoringDxd" Name="RT Dxd storing"></Item>
+				<Item GUID="{94E6B0FD-AE2E-4DB6-A2DC-70E5FBA00A8A}" Name="Psophometer instrument plugin"></Item>
+				<Item GUID="DSFft" Name="RT FFT"></Item>
+				<Item GUID="{9C17D884-C6E9-45B2-875B-B20DC15321B2}" Name="SendMail"></Item>
+				<Item GUID="{9EC9624D-3D85-41CE-B289-926589195695}" Name="Aircraft Electric Power"></Item>
+				<Item GUID="{22C5D443-7CE3-4FD6-93D9-E4DF59316370}" Name="Sequencer"></Item>
+				<Item GUID="{C326B16E-DFC1-4AF3-AC50-33E8C666D15A}" Name="LX Logging"></Item>
+				<Item GUID="{0468DAFD-CD6F-4E93-AA7C-3F29BF9B56BB}" Name="LGS Fiber bragg grating interrogator"></Item>
+				<Item GUID="DSStoringCSV" Name="RT CSV storing"></Item>
+				<Item GUID="{07FB1025-5603-44FC-B5FF-2038B85F98F4}" Name="Photron hi-speed cameras support"></Item>
+				<Item GUID="{31AB1B8E-988C-44B1-9874-BC62CB823DB4}" Name="Modbus Server"></Item>
+				<Item GUID="{9F624607-9F34-4724-8AD9-C48EA49C3B89}" Name="RS232-CSV Plugin"></Item>
+				<Item GUID="{0B3B7279-6B96-465F-AC36-8CD74EF13EE9}" Name="Third party extension"></Item>
+				<Item GUID="{AFEDC59B-1647-43BE-A0CC-62DF4746DC24}" Name="EtherCAT ENI file exporter plugin"></Item>
+				<Item GUID="{DD89FDFF-47FE-4D1F-8A1D-B5F84EE4C2F2}" Name="ENI Export"></Item>
+				<Item GUID="DSPowerAC" Name="RT AC power"></Item>
+				<Item GUID="{1CE0C172-BD95-4167-9A8B-373416D79FDC}" Name="Multichannel function generator"></Item>
+				<Item GUID="{199B8A9E-32A4-49C6-A033-F31A61CDF502}" Name="Ballard ARINC devices support"></Item>
+				<Item GUID="{7E6505ED-D4A5-4EC5-8C89-3DCEEB256CF3}" Name="CAN FD acquisition (3rd party devices)"></Item>
+				<Item GUID="{BB62F3CA-097B-44DB-9FAE-DB81BC8EBC85}" Name="Order analysis sound power"></Item>
+				<Item GUID="{607F0245-6566-4366-8BA9-D311D922604F}" Name="ADV601"></Item>
+				<Item GUID="{8CED6BB4-CB68-42A4-B38C-8E662DDC1471}" Name="PCM Chapter 7"></Item>
+				<Item GUID="{00450C0E-F19B-428E-851F-C206BC676836}" Name="Brake Noise"></Item>
+				<Item GUID="{EBF5FB6C-5234-4BAF-BB0E-C9B07F9E0016}" Name="Siemens S7 plugin"></Item>
+				<Item GUID="{70BC5B8D-94B2-4E63-8865-6B05005B5196}" Name="DAQ"></Item>
+				<Item GUID="{1A219CA0-9403-4CCF-953E-73EE14F226F0}" Name="Test bed plugin"></Item>
+				<Item GUID="{ACFD147E-5898-48D9-9F40-AB8FBD06E354}" Name="A generic plugin for serial communication"></Item>
+				<Item GUID="{1CC6B503-CA18-422D-9A45-61AB6236C81D}" Name="Ethernet Receiver plugin"></Item>
+				<Item GUID="{B163E355-4956-4A24-8469-7E4BDC5120F9}" Name="MODBBUS protocol support"></Item>
+				<Item GUID="{95177E33-2A98-4D13-9990-95BFB01C0939}" Name="Plugin for CrossBow 440"></Item>
+				<Item GUID="{276C66A4-ACC3-4184-9950-3BFDCEEE1D45}" Name="Database storage plugin"></Item>
+				<Item GUID="{7A308F49-7C00-42C4-B9E6-6C81C37B4363}" Name="PCM"></Item>
+				<Item GUID="DSEthernet" Name="RT Ethernet"></Item>
+				<Item GUID="{0E4A0EA1-5A01-40A8-8D4F-CDCCFF5B1316}" Name="DATX import"></Item>
+				<Item GUID="{AFAB3475-861F-4E6B-9D3B-FA6C0E340C15}" Name="Navion"></Item>
+				<Item GUID="{22F81D14-04B8-4AFE-8BBC-3F345F3F453B}" Name="Angle sensor math"></Item>
+				<Item GUID="{DF4BDF00-3320-415C-BF17-2A62FBC2F57D}" Name="Velodyne Lidar"></Item>
+				<Item GUID="{1FD767D2-E444-4C0B-B151-CD136BC24A11}" Name="C++ Script"></Item>
+				<Item GUID="{084E3C36-B7F4-4E47-958F-73EE26EA86FC}" Name="Order tracking"></Item>
+				<Item GUID="DSSftpClient" Name="RT SFTP client"></Item>
+				<Item GUID="{9CAC9B53-6B9F-491E-9184-DC20CEEFFD17}" Name="DEWESoft Selective Storing (FLIR) plugin"></Item>
+				<Item GUID="DSModbus" Name="RT Modbus"></Item>
+				<Item GUID="{5A600F8A-67FB-4BC0-A82F-50E4789E7006}" Name="Energy calculation"></Item>
+				<Item GUID="DSDecimator" Name="RT Decimator"></Item>
+				<Item GUID="{2802FBE4-2D63-4E98-9D11-A2296AF11CE8}" Name="CAN plugin acquisition"></Item>
+				<Item GUID="{97926AB7-1654-4C7B-B756-596A7B43CBE8}" Name="Optris infrared cameras"></Item>
+				<Item GUID="{9951FEE7-FDE6-4D9C-9A47-7D92CC298246}" Name="MonoDaq-u"></Item>
+				<Item GUID="{1B747018-5632-4641-AC37-4EFE2CD2C161}" Name="Microstrain MIP"></Item>
+				<Item GUID="{0703F7E0-21AA-4EE6-9036-7D968650B91D}" Name="iNET compliant data streams plugin"></Item>
+				<Item GUID="{D6278AFF-3DFD-43C4-AF90-6D951F920DEE}" Name="CAPS Plugin"></Item>
+				<Item GUID="DSPowerDC" Name="RT DC power"></Item>
+				<Item GUID="{F3FF8236-E755-49C6-9DA8-484D1AE2B38A}" Name="XCP Slave"></Item>
+				<Item GUID="{A27F387A-FD43-4B0E-A377-6ADBC2D4135C}" Name="Modbus Client"></Item>
+				<Item GUID="{50BB8ED7-34AF-4C0B-84AF-DEB9CDC39C88}" Name="Rotor Balancer"></Item>
+				<Item GUID="{7DEC5DB0-4FFF-4E46-8CFE-33745C6B73F5}" Name="Combustion Analysis - Base"></Item>
+				<Item GUID="{F30B0333-719E-47BC-BF02-F8CD8158035D}" Name="DataManager plugin"></Item>
+				<Item GUID="{A6D1DC70-8C1D-40E3-80C7-B57944E46E2F}" Name="OLD DS-NET"></Item>
+				<Item GUID="{958E7B3B-5EC2-4F00-94AA-EB5C8F18EE0A}" Name="OLD OPC Server"></Item>
+				<Item GUID="{8125D261-DA66-4C00-9CA9-316D8D64D352}" Name="Polygon for vehicle analysis ver 2"></Item>
+				<Item GUID="{BE61EBA8-0001-4F86-AF96-7F6A0D18AE1E}" Name="Motor Analysis"></Item>
+				<Item GUID="{74E8FBB2-38BA-46BC-A56F-5F8D68078390}" Name="Cepstrum"></Item>
+				<Item GUID="{B5E0111B-4F66-4A19-88F1-09F77F1F5EBD}" Name="Historian service"></Item>
+				<Item GUID="{CFE0A2FC-E869-4EDF-98F9-B2A09BC7BCDD}" Name="Power analysis"></Item>
+				<Item GUID="{D97C530B-0655-45F7-8748-FC45559756FE}" Name="DS-NET plugin"></Item>
+				<Item GUID="{4B0D62E7-82F8-4861-935F-5F161AE9E63C}" Name="Ethernet transmitter"></Item>
+				<Item GUID="{79D37AB1-6BE5-4009-9393-FF0D7A1882D4}" Name="Combustion Engine Analysis - Advanced"></Item>
+				<Item GUID="{8101A50C-DF21-45B6-98A0-03AF80345C81}" Name="Single channel function generator"></Item>
+				<Item GUID="{C953A1F9-51BE-4FEF-BBA9-D14A5E8D1ADB}" Name="Shock response spectrum plugin"></Item>
+				<Item GUID="{98A44F94-84DB-46AB-A8FB-4E68231921CA}" Name="Chapter 10 plugin"></Item>
+				<Item GUID="{69163723-0209-41D1-8C2E-0EA7B61360F8}" Name="CAN acquisition"></Item>
+				<Item GUID="{446E62D7-E1FA-478B-A19D-6E3A2F0AFA8F}" Name="Velodyne Lidar sensor plugin"></Item>
+				<Item GUID="{50A3789F-01A5-45C0-BCCE-D6AC30BC5FAB}" Name="OBDII vehicle bus support"></Item>
+				<Item GUID="DSFatigue" Name="RT Fatigue analysis"></Item>
+				<Item GUID="{18C7A0F9-805F-4FD7-B240-2CD421EDB4A3}" Name="Barcode scanner"></Item>
+				<Item GUID="{32D2C94A-F7F6-49BF-8465-1C5B1EAD9FE1}" Name="SENT"></Item>
+				<Item GUID="{E041D5BC-B586-4903-93CD-059F8C995D2A}" Name="RT60 plugin"></Item>
+				<Item GUID="{F6DE0DA1-AA53-4923-B920-7238A0CDA1B6}" Name="CAN FD acquisition"></Item>
+				<Item GUID="{CC1A2511-FCEC-4968-B2A7-F0CC3990C255}" Name="Envelope detection"></Item>
+				<Item GUID="{8E587C3A-CB90-4A3E-8748-F0BFCCE61D96}" Name="Tracking Filter"></Item>
+				<Item GUID="DSStrainRosette" Name="RT Rosettes"></Item>
+				<Item GUID="{DD70E81F-BC8C-44A0-A8DE-C5E47EE0DEDE}" Name="Combustion Engine Analysis - Base"></Item>
+				<Item GUID="{931CC988-3ECA-499C-A1F7-B4BA0AAC0062}" Name="Full Spectrum"></Item>
+				<Item GUID="{1ACD8C4D-4059-4228-946A-015C5B8F6F62}" Name="EIS Analyzer"></Item>
+				<Item GUID="DSExactFrequency" Name="RT Exact frequency"></Item>
+				<Item GUID="DSIirFilter" Name="RT IIR filter"></Item>
+				<Item GUID="{C97268C1-D171-417A-96F1-F6D131426894}" Name="Kistler Roadyn torque wheels plugin"></Item>
+				<Item GUID="{16E70608-CBD8-4C73-9C0E-D1E9FFA30F34}" Name="OBDII"></Item>
+				<Item GUID="{F6E4CEB9-ABAF-4ECB-A841-D888BF12D602}" Name="AstroMed Plugin"></Item>
+				<Item GUID="{3741BE60-574C-44C4-A492-927CBC50CF03}" Name="Sine processing"></Item>
+				<Item GUID="{E745BB8F-89A3-4C2B-80BE-2706FBF30E99}" Name="MQTT Client Plugin"></Item>
+				<Item GUID="{69D91382-B5D0-45E2-9C25-DB851F515778}" Name="CMP data plugin"></Item>
+				<Item GUID="{4D26306E-D17C-4276-A52A-8DA78CD70A93}" Name="TCP/IP Binary Client"></Item>
+				<Item GUID="{2A2EE9EA-E7F7-42C2-BE57-FDFC2F414935}" Name="Missed Distance Calculator plugin"></Item>
+				<Item GUID="{4DCDE7A8-A9CB-4F78-9C68-A63D4805A129}" Name="Sound levels"></Item>
+				<Item GUID="{71941CC2-5EFF-4126-9609-F1C425294C99}" Name="Moog"></Item>
+				<Item GUID="DSFirFilter" Name="RT FIR filter"></Item>
+				<Item GUID="DSAlarm" Name="RT Alarm"></Item>
+				<Item GUID="{61D6C460-4AB9-443F-BEEF-3B33DD772C9D}" Name="Dewesoft NET"></Item>
+				<Item GUID="DSHistorianSubscriber" Name="RT Historian subscriber"></Item>
+				<Item GUID="{BF22A2BE-C487-439D-B593-E1FB8CDE8F96}" Name="NMEA 2000"></Item>
+				<Item GUID="{4BC05A61-29E6-4138-90EF-C9E5278343A7}" Name="Plugin for FlexRay system bus"></Item>
+				<Item GUID="{FA700D17-9074-4CB1-81D6-2FA8B6FB2C59}" Name="Gyro platform - LORD MicroStrain"></Item>
+				<Item GUID="DSUserInput" Name="RT User inputs"></Item>
+				<Item GUID="{AE4338D2-F34E-4F45-8A3A-7A7A9B2AAE65}" Name="Octave band analysis"></Item>
+				<Item GUID="{151BA678-973C-494C-8FBD-F7B5DB959465}" Name="Online Data Export (ODE)"></Item>
+				<Item GUID="DSStructureToSignal" Name="RT Structure to signal"></Item>
+				<Item GUID="DSXcpSlave" Name="RT XCP slave"></Item>
+				<Item GUID="{37C27551-BCA3-4B4F-AC47-A1B2E5792647}" Name="Microstrain 3DM-GX3 Plugin"></Item>
+				<Item GUID="{80427010-5086-44A0-93B2-7138602DEC91}" Name="Torsional vibration"></Item>
+				<Item GUID="{87A86BA4-DA30-40A7-86FF-8F12200B67BA}" Name="Human body vibration"></Item>
+				<Item GUID="{F59F7D71-019B-4CE8-8FA5-AC2EB88CD296}" Name="FLIR Thermovision cameras plugin"></Item>
+				<Item GUID="DSIntegrationDerivation" Name="RT Time integration, derivation"></Item>
+				<Item GUID="{6CDA6E6C-E6C6-478A-8C5F-4BDFAA51BE53}" Name="Fatigue analysis option"></Item>
+			</Options>
+			<Packages></Packages>
+		</License>
+	</Licensing>
+	<Plugins>
+		<Plugin Index="{69D91382-B5D0-45E2-9C25-DB851F515778}" Descr="CMP" Version="1.0.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{25DF77CE-AAC1-4E93-A76F-AFB7B72CFEF2}" Descr="Polygon (deprecated)" Version="3.3.5">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{71866A99-F638-4EE9-88DC-3350D7175231}" Descr="Vehicle simulation" Version="4.0.1">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{1A219CA0-9403-4CCF-953E-73EE14F226F0}" Descr="TestBed" Version="7.1.7">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{DF4BDF00-3320-415C-BF17-2A62FBC2F57D}" Descr="Velodyne" Version="2.3.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{AFAB3475-861F-4E6B-9D3B-FA6C0E340C15}" Descr="Navion" Version="2.1.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{4BC05A61-29E6-4138-90EF-C9E5278343A7}" Descr="FlexRay" Version="2.4.2">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{636D4CE1-B6B1-4517-A966-9677E515339F}" Descr="KiRoad" Version="4.1.6">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{EBF5FB6C-5234-4BAF-BB0E-C9B07F9E0016}" Descr="Siemens S7" Version="1.2.6">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{3AC707FC-5154-4BE6-938A-16809797CFD7}" Descr="ADMA Ethernet" Version="1.2.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{DD89FDFF-47FE-4D1F-8A1D-B5F84EE4C2F2}" Descr="ENI Export" Version="1.8.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{18C7A0F9-805F-4FD7-B240-2CD421EDB4A3}" Descr="Barcode scanner" Version="2.1.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{0BEC4A41-B2FB-4804-A181-CC82085131FC}" Descr="OPC UA Server" Version="4.2.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{355AA2F3-DDBF-4CC8-A87C-82975F7416F2}" Descr="Sound Output" Version="1.5">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{16E70608-CBD8-4C73-9C0E-D1E9FFA30F34}" Descr="OBDII" Version="3.1.11">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{E9BB6CA2-9EAA-419F-92E7-90B61346F45B}" Descr="LIN" Version="1.3.9">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{00450C0E-F19B-428E-851F-C206BC676836}" Descr="Brake noise" Version="1.4.3">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{8A5EA3F7-2EA2-41F1-A2E7-1BB2A487B1AE}" Descr="Gantner" Version="5.1.5">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{B75010ED-4933-49E9-B05A-FA9C8EC4EA0A}" Descr="AutoExport" Version="1.9.4">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{936E655A-55F4-40E7-9A63-E0F07153AB7E}" Descr="Sound intensity" Version="3.7.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{50A3789F-01A5-45C0-BCCE-D6AC30BC5FAB}" Descr="OBD2" Version="2.0.4">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{F3FF8236-E755-49C6-9DA8-484D1AE2B38A}" Descr="XCP Slave" Version="1.1.9">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{A27F387A-FD43-4B0E-A377-6ADBC2D4135C}" Descr="Modbus C" Version="2.3.11">
+			<Used>False</Used>
+			<Name>Modbus C</Name>
+			<GroupName>Other</GroupName>
+			<Version>2.3.11</Version>
+			<TLB>0</TLB>
+			<Description>Modbus Client: TCP/IP read </Description>
+			<Vendor>Dewesoft</Vendor>
+			<HWSetup>
+				<ModbusDevices Version="2">
+					<Devices>
+						<NoOfItems>1</NoOfItems>
+						<ContainerRow_0 ClassName="THwSetupDevice">
+							<ModbusServer>
+								<TcpSettings></TcpSettings>
+								<AlternativeTcpSettings GroupIsInactive=""></AlternativeTcpSettings>
+								<ModbusSettings></ModbusSettings>
+								<LogSettings></LogSettings>
+							</ModbusServer>
+						</ContainerRow_0>
+					</Devices>
+					<HwDevicesGridSettings></HwDevicesGridSettings>
+				</ModbusDevices>
+			</HWSetup>
+		</Plugin>
+		<Plugin Index="{F30B0333-719E-47BC-BF02-F8CD8158035D}" Descr="Data manager" Version="3.1.3">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{FA700D17-9074-4CB1-81D6-2FA8B6FB2C59}" Descr="LORDMicroStrain" Version="2.3.5">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{E84E4F26-1E75-48B1-A60B-A239C195E248}" Descr="DS-IMU" Version="4.0.2">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{31AB1B8E-988C-44B1-9874-BC62CB823DB4}" Descr="Modbus S" Version="1.0.6">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{EAD0C2D4-0775-4486-9C81-CEBB4640CE99}" Descr="Excel Writer" Version="1.4.5">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{09FC95F3-18B1-41AE-A44E-DD4D0719614A}" Descr="Sound power" Version="5.8.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{4B0D62E7-82F8-4861-935F-5F161AE9E63C}" Descr="Ethernet transmitter" Version="1.0.1">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{9951FEE7-FDE6-4D9C-9A47-7D92CC298246}" Descr="MonoDAQ-U" Version="2.2.0.38">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{ACFD147E-5898-48D9-9F40-AB8FBD06E354}" Descr="Serial Com" Version="2.4.1">
+			<Used>False</Used>
+			<Name>Serial Com</Name>
+			<GroupName>Other</GroupName>
+			<Version>2.4.1</Version>
+			<TLB>630</TLB>
+			<Description>plugin for serial communication (RS232, RS485, ..)</Description>
+			<Vendor>Dewesoft</Vendor>
+			<HWSetup>
+				<HwSetupGeneral>
+					<HwSerialComDevices></HwSerialComDevices>
+				</HwSetupGeneral>
+				<SetupFormatVersion>1</SetupFormatVersion>
+			</HWSetup>
+		</Plugin>
+		<Plugin Index="{AAAB2B14-1146-48F9-A4A8-6E519AC1775B}" Descr="CPAD2" Version="2.0.3">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{71941CC2-5EFF-4126-9609-F1C425294C99}" Descr="Moog" Version="1.0.2">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{97926AB7-1654-4C7B-B756-596A7B43CBE8}" Descr="Optris" Version="2.1.19">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{98A44F94-84DB-46AB-A8FB-4E68231921CA}" Descr="Chapter 10" Version="8.7.3">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{2C548ADB-71DA-4F07-A413-7ECA93FF8FB7}" Descr="OxTS" Version="1.2.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{688BD6E2-9110-4083-AA39-051D50B7D0FA}" Descr="PCM (Secondary)" Version="14.5.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{09A058FF-D127-49E0-8185-A34F06FD6F81}" Descr="NMEA GNSS" Version="1.3.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{7A308F49-7C00-42C4-B9E6-6C81C37B4363}" Descr="PCM" Version="14.5.2">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{0468DAFD-CD6F-4E93-AA7C-3F29BF9B56BB}" Descr="LGS FBG" Version="1.2.4">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{0703F7E0-21AA-4EE6-9036-7D968650B91D}" Descr="iNET Plugin" Version="3.1.1">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{49F313CA-8EED-435C-A44C-75CD82EAB826}" Descr="Scanivalve" Version="1.4.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{E745BB8F-89A3-4C2B-80BE-2706FBF30E99}" Descr="Historian Client" Version="2.4.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{A41AE724-E29A-4F91-B346-526E243F9FC0}" Descr="Watchdog" Version="1.0.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{8125D261-DA66-4C00-9CA9-316D8D64D352}" Descr="Polygon" Version="4.3.5">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{0BF03FF7-A839-4AE7-9A1F-46314491EF80}" Descr="DS-REM-CTRL" Version="1.6.0">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{615B5968-4054-47C5-ABAB-0A2FB0986843}" Descr="XCP master" Version="6.0.7">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{1CC6B503-CA18-422D-9A45-61AB6236C81D}" Descr="Ethernet receiver" Version="4.9.4">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{199B8A9E-32A4-49C6-A033-F31A61CDF502}" Descr="ARINC_MIL1553" Version="3.6.1">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{EC8701C6-369C-4CE5-B4CF-3EF1E608AA6D}" Descr="DS-GYRO" Version="1.2.7">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{F7002ADF-8A30-436F-B668-B248C5E3E835}" Descr="Chapter 10 (Secondary)" Version="8.7.3">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{D97C530B-0655-45F7-8748-FC45559756FE}" Descr="DS NET" Version="5.1.5">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{C97268C1-D171-417A-96F1-F6D131426894}" Descr="RoaDyn2000" Version="4.7.1">
+			<Used>False</Used>
+		</Plugin>
+		<Plugin Index="{856904AF-B90D-4CDB-93F4-3B1F151887A0}" Descr="OPC UA Client" Version="4.1.9">
+			<Used>False</Used>
+		</Plugin>
+	</Plugins>
+	<Computer>
+		<HDD_C_Total>122880 MB</HDD_C_Total>
+		<HDD_C_Free>14319 MB</HDD_C_Free>
+		<HDD_D_Total>334654 MB</HDD_D_Total>
+		<HDD_D_Free>307693 MB</HDD_D_Free>
+		<RAM_Total>7860 MB</RAM_Total>
+		<RAM_Free>2718 MB</RAM_Free>
+		<OS_Type>Windows 11 Build 26300</OS_Type>
+	</Computer>
+</DewesoftProjectSetup>

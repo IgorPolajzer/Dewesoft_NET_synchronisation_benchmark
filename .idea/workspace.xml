@@ -4,10 +4,25 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3ff44517-2a6c-48ff-be60-c017a99ce05d" name="Changes" comment="Removed time axis cropping">
+    <list default="true" id="3ff44517-2a6c-48ff-be60-c017a99ce05d" name="Changes" comment="Removed mean deviation graphs">
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/benchmarks/delta_t_comparison.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cpp_script/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cpp_script/main.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dewesoft_files/master_projects/Clock_trigger_synchronisation.000" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dewesoft_files/master_projects/IRIG-B_DC_synchronisation.000" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dewesoft_files/master_projects/Standalone_synchronisation.000" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dewesoft_files/sequencer/Synchronisation_demo.dxt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dewesoft_files/setup/Igor_second_project_master.dxs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dewesoft_files/setup/Igor_second_project_slave.dxs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dewesoft_files/slave_projects/Clock_trigger_synchronisation.dxp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dewesoft_files/slave_projects/IRIG-B_DC_synchronisation.dxp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dewesoft_files/slave_projects/Standalone_synchronisation.dxp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/documentation/Machine_condition_monitoring_with_distributed_sensors-2.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main_plot.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/plot_util.py" beforeDir="false" afterPath="$PROJECT_DIR$/plot_util.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,20 +60,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;Python.main_plot.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "Python.main_plot.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/igor.polajzer/Desktop/Dewesoft/projects/Second_project/Dewesoft_NET_synchronisation_benchmark/documentation",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
-  <component name="RunManager" selected="Python.main_plot">
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\igor.polajzer\Desktop\Dewesoft\projects\Second_project\Dewesoft_NET_synchronisation_benchmark\documentation" />
+      <recent name="C:\Users\igor.polajzer\Desktop\Dewesoft\projects\Second_project\Dewesoft_NET_synchronisation_benchmark" />
+      <recent name="C:\Users\igor.polajzer\Desktop\Dewesoft\projects\Second_project\Dewesoft_NET_synchronisation_benchmark\dewesoft_files\setup" />
+      <recent name="C:\Users\igor.polajzer\Desktop\Dewesoft\projects\Second_project\Dewesoft_NET_synchronisation_benchmark\dewesoft_files\slave_projects" />
+      <recent name="C:\Users\igor.polajzer\Desktop\Dewesoft\projects\Second_project\Dewesoft_NET_synchronisation_benchmark\dewesoft_files\master_projects" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\igor.polajzer\Desktop\Dewesoft\projects\Second_project\Dewesoft_NET_synchronisation_benchmark\dewesoft_files\setup" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.main">
     <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="Dewesoft_NET_synchronisation_benchmark" />
       <option name="ENV_FILES" value="" />
@@ -111,8 +142,8 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.main_plot" />
         <item itemvalue="Python.main" />
+        <item itemvalue="Python.main_plot" />
       </list>
     </recent_temporary>
   </component>
@@ -134,7 +165,7 @@
       <workItem from="1796206088596" duration="2939000" />
       <workItem from="1796635129063" duration="12389000" />
       <workItem from="1796733604429" duration="1450000" />
-      <workItem from="1796798732133" duration="1815000" />
+      <workItem from="1796798732133" duration="4796000" />
     </task>
     <task id="LOCAL−00001" summary="Init commit">
       <option name="closed" value="true" />
@@ -178,7 +209,14 @@
       <option name="presentableId" value="LOCAL−00006" />
       <updated>1796650035460</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL−00007" summary="Removed mean deviation graphs">
+      <option name="closed" value="true" />
+      <created>1796803342726</created>
+      <option name="number" value="LOCAL−00007" />
+      <option name="presentableId" value="LOCAL−00007" />
+      <updated>1796803342726</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -190,10 +228,11 @@
     <MESSAGE value="Finished benchmark util script" />
     <MESSAGE value="Added IRIG-B_DC dissconection bench" />
     <MESSAGE value="Removed time axis cropping" />
-    <option name="LAST_COMMIT_MESSAGE" value="Removed time axis cropping" />
+    <MESSAGE value="Removed mean deviation graphs" />
+    <option name="LAST_COMMIT_MESSAGE" value="Removed mean deviation graphs" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/Dewesoft_NET_synchronisation_benchmark$main.coverage" NAME="main Coverage Results" MODIFIED="1796650098673" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Dewesoft_NET_synchronisation_benchmark$main_plot.coverage" NAME="main_plot Coverage Results" MODIFIED="1796733764446" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Dewesoft_NET_synchronisation_benchmark$main_plot.coverage" NAME="main_plot Coverage Results" MODIFIED="1796806969485" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Dewesoft_NET_synchronisation_benchmark$main.coverage" NAME="main Coverage Results" MODIFIED="1796806987803" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
